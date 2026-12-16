@@ -8,6 +8,8 @@ interface User {
   status: string;
   isActive: boolean;
   profilePicture?: string;
+  skills?: string[];
+  specializations?: string[];
 }
 
 interface AuthContextType {
